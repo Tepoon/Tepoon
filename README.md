@@ -18,3 +18,14 @@ Multimedia:
   - DaVinci Resolve
   - Adobe After Effects
   - Adobe Photoshop
+
+
+
+
+
+
+
+
+
+
+_This will pile up in the future. Just let me cook._
