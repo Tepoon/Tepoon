@@ -2,7 +2,7 @@
 
 I'm Jet, a highschool senior going into college.
 
-Currently studying everything I need for college
+I am currently studying everything I need for college.🔄
 
 Frontend:
   - Html
