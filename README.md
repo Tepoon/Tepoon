@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**Tepoon/Tepoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Jet, a highschool senior going into college.
 
-Here are some ideas to get you started:
+Currently studying everything I need for college
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frontend:
+  - Html
+  - Css
+  - JavaScript (In progress)
+
+Backend:
+  - JavaScript (In progress)
+  - Python (In progress)
+
+
+Multimedia:
+  - DaVinci Resolve
+  - Adobe After Effects
+  - Adobe Photoshop
